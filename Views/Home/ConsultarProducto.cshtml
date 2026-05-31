@@ -1,0 +1,29 @@
+@model productos.Models.Producto
+
+@{
+    ViewData["Title"] = "Consultar Producto";
+}
+
+<center>
+    <h2>Consultar Producto</h2>
+</center>
+
+<div class="container">
+
+    <form>
+
+        <input type="number"
+               name="id"
+               class="form-control"
+               placeholder="Ingrese ID del producto">
+
+        <br>
+
+        <input type="submit"
+               value="Consultar"
+               asp-action="Resultado"
+               class="btn btn-primary">
+
+    </form>
+
+</div>
